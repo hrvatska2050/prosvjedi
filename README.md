@@ -2,6 +2,7 @@
 
 | Što? | Tko? | Gdje? | Kada? | Zašto? |
 | :---- | :---- | :---- | :---- | :---- |
+| okupljanje | A-HSP ([Index](https://www.index.hr/vijesti/clanak/keleminec-i-ekipa-pred-stanom-sandre-bencic-jucer-je-upozorila-na-zastrasivanje/2864925.aspx)) | ispred stana saborske zastupnice Sandre Benčić, Zagreb | 05.12.2026 | |
 | prosvjed | Greenpeace Hrvatska ([Klimatski](https://klimatski.hr/2026/12/04/greenpeace-ivana-d-na-dnu-mora-ini-stedi-milijune/)) | ispred sjedišta Ine, Zagreb | 04.12.2026 | povodom šeste godišnjice potonuća plinske platforme “Ivana D” koju je Ina odlučila ostaviti na morskom dnu |
 | mirno okupljanje | inicijativa “Od srca do srca za potrebite” ([HINA v.](https://www.youtube.com/watch?v=xM2-iSuDTds)) | Trg kralja Tomislava, Zagreb | 25.11.2026 | kako bi upozorili na  na važnost borbe protiv nasilja nad ženama i femicida |
 | prosvjed | bivši radnici tvornice azbesta “Salonit” ([RTL v.](https://www.youtube.com/watch?v=1WMExg9-Jc8)) | ispred zgrade Sabora, Zagreb | 24.11.2026 | traže odštetu zbog dugogodišnje izloženosti štetnim kemikalijama |
