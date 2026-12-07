@@ -1,4 +1,4 @@
-10.12. prosvjed, “Od srca do srca za potrebite”, Zagreb, Međunarodni dan ljudskih prava [Promise](https://promise.hr/advent-je-poceo-bljestavilo-posvuda-a-mi-brojimo-sve-vise-mrtvih-i-bolesnih/)
+10.12. prosvjed, “Od srca do srca za potrebite”, Zagreb, Međunarodni dan ljudskih prava [Promise](https://promise.hr/advent-je-poceo-bljestavilo-posvuda-a-mi-brojimo-sve-vise-mrtvih-i-bolesnih/)  
 03.12. prosvjed, osobni asistenti [H-alter](https://h-alter.org/sto-nas-ceka/pritisak-odozdo/prosvjed-nasa-prava-njihova-sloboda/)
 
 | Što? | Tko? | Gdje? | Kada? | Zašto? |
