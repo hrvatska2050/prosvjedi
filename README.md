@@ -3,6 +3,7 @@
 
 | Što? | Tko? | Gdje? | Kada? | Zašto? |
 | :---- | :---- | :---- | :---- | :---- |
+| mirni prosvjed | stanovnici Dankovca u Gornjoj Dubravi ([HRT v.](https://www.youtube.com/watch?v=rRTaIw2i7xI)) | ispred Gradske skupštine, Zagreb | 07.12.2026 | zbog učestalih višednevnih nestanaka vode; traže novi cjevovod |
 | prosvjed i blokada prometa | stanari Vrtlarske ulice ([Jutarnji](https://www.jutarnji.hr/vijesti/zagreb/video-kaos-u-zagrebackoj-ulici-stanari-na-rubu-ocaja-snimili-smo-i-sukob-u-mjesec-dana-vise-od-tisucu-prijava-15772495), [RTL v.](https://www.youtube.com/watch?v=vaKYoR0zjMo)) | Zagreb | 07.12.2026 | zbog velikog broja nepropisno parkiranih automobila; traže povrat parkirnih mjesta za stanare |
 | okupljanje | A-HSP ([Index](https://www.index.hr/vijesti/clanak/keleminec-i-ekipa-pred-stanom-sandre-bencic-jucer-je-upozorila-na-zastrasivanje/2864925.aspx)) | ispred stana saborske zastupnice Sandre Benčić, Zagreb | 05.12.2026 | |
 | prosvjed | Greenpeace Hrvatska ([Klimatski](https://klimatski.hr/2026/12/04/greenpeace-ivana-d-na-dnu-mora-ini-stedi-milijune/)) | ispred sjedišta Ine, Zagreb | 04.12.2026 | povodom šeste godišnjice potonuća plinske platforme “Ivana D” koju je Ina odlučila ostaviti na morskom dnu |
