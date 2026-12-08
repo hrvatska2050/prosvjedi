@@ -3,6 +3,7 @@
 
 | Što? | Tko? | Gdje? | Kada? | Zašto? |
 | :---- | :---- | :---- | :---- | :---- |
+| prosvjed i blokada prometa | stanari Vrtlarske ulice ([Jutarnji](https://www.jutarnji.hr/vijesti/zagreb/video-kaos-u-zagrebackoj-ulici-stanari-na-rubu-ocaja-snimili-smo-i-sukob-u-mjesec-dana-vise-od-tisucu-prijava-15772495)) | Zagreb | 07.12.2026 | zbog velikog broja nepropisno parkiranih automobila |
 | okupljanje | A-HSP ([Index](https://www.index.hr/vijesti/clanak/keleminec-i-ekipa-pred-stanom-sandre-bencic-jucer-je-upozorila-na-zastrasivanje/2864925.aspx)) | ispred stana saborske zastupnice Sandre Benčić, Zagreb | 05.12.2026 | |
 | prosvjed | Greenpeace Hrvatska ([Klimatski](https://klimatski.hr/2026/12/04/greenpeace-ivana-d-na-dnu-mora-ini-stedi-milijune/)) | ispred sjedišta Ine, Zagreb | 04.12.2026 | povodom šeste godišnjice potonuća plinske platforme “Ivana D” koju je Ina odlučila ostaviti na morskom dnu |
 | mirno okupljanje | inicijativa “Od srca do srca za potrebite” ([HINA v.](https://www.youtube.com/watch?v=xM2-iSuDTds)) | Trg kralja Tomislava, Zagreb | 25.11.2026 | kako bi upozorili na  na važnost borbe protiv nasilja nad ženama i femicida |
