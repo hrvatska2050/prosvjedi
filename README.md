@@ -1,4 +1,4 @@
-12.12. prosvjed, studentska inicijativa “Vrijeme za promjene”, u sedam gradova [Index](https://www.index.hr/vijesti/clanak/mladi-sutra-prosvjeduju-u-sedam-hrvatskih-gradova/2867555.aspx)
+12.12. prosvjed, studentska inicijativa “Vrijeme za promjene”, u sedam gradova [Index](https://www.index.hr/vijesti/clanak/mladi-sutra-prosvjeduju-u-sedam-hrvatskih-gradova/2867555.aspx)  
 10.12. prosvjed, “Od srca do srca za potrebite”, Zagreb, Međunarodni dan ljudskih prava [Promise](https://promise.hr/advent-je-poceo-bljestavilo-posvuda-a-mi-brojimo-sve-vise-mrtvih-i-bolesnih/)  
 03.12. prosvjed, osobni asistenti [H-alter](https://h-alter.org/sto-nas-ceka/pritisak-odozdo/prosvjed-nasa-prava-njihova-sloboda/)
 
